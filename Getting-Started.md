@@ -3,7 +3,7 @@
 ## Table of Contents
 
 1. [Main Menu](#main-menu)
-2. [Exploration](#drawing)
+2. [Exploration](#exploration)
 3. [Option Menu](#option-menu)
 
 ---
