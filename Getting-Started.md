@@ -20,7 +20,7 @@ In this menu, you can press `ESCAPE` to exit the application or select the fract
 
 Once the application has started, your chosen fractal will be rendered on the screen.
 
-![Mandelbrot set](https://github.com/Horizon-NTH/FractalExplorer/blob/master/assets/screenshots/fractal.png)
+![Mandelbrot set](https://github.com/Horizon-NTH/FractalExplorer/blob/master/assets/screenshots/mandelbrot0.png)
 
 Within this interface, utilize the `LEFT CLICK` of your mouse to navigate the fractal, and use the `SCROLL` wheel to zoom in. If you wish to access further configurations, simply press `ESCAPE` to enter the [Option Menu](#option-menu).
 
