@@ -10,8 +10,6 @@
 
 - [Gallery](https://github.com/Horizon-NTH/FractalExplorer/wiki/Gallery): This is perfect if you simply want to see Fractal's beaty.
 
-- [Documentation](https://github.com/Horizon-NTH/FractalExplorer/wiki/Documentation): This guide is for users wanting to see what they can do with the source code.
-
 # Dependencies
 
 * **HorizonGUI**
