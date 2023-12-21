@@ -3,6 +3,7 @@
 ## Table of Contents
 
 * [Mandelbrot Set](#mandelbrot-set)
+* [Julia Set](#julia-set)
 
 ---
 
@@ -37,3 +38,43 @@
 
 ![Mandelbrot set image](https://raw.githubusercontent.com/Horizon-NTH/FractalExplorer/master/assets/screenshots/mandelbrot10.png)
  > Mandelbrot set centered at (-0.17644730297590860424, 0.65055927099083299403) with an offset of 6.3943944920943917193e-06
+
+---
+
+## [Julia Set](https://en.wikipedia.org/wiki/Julia_set)
+
+![Julia set image](https://raw.githubusercontent.com/Horizon-NTH/FractalExplorer/master/assets/screenshots/julia0.png)
+ > Julia set with a complex c as c = -0.979812 - 0.258412i
+
+![Julia set image](https://raw.githubusercontent.com/Horizon-NTH/FractalExplorer/master/assets/screenshots/julia1.png)
+ > Julia set with a complex c as c = 0.376851 - 0.258412i
+
+![Julia set image](https://raw.githubusercontent.com/Horizon-NTH/FractalExplorer/master/assets/screenshots/julia2.png)
+ > Julia set with a complex c as c = -1.11978 + 0.22611i
+
+![Julia set image](https://raw.githubusercontent.com/Horizon-NTH/FractalExplorer/master/assets/screenshots/julia3.png)
+ > Julia set with a complex c as c = -0.64603i
+
+![Julia set image](https://raw.githubusercontent.com/Horizon-NTH/FractalExplorer/master/assets/screenshots/julia4.png)
+ > Julia set with a complex c as c = -0.57066 - 0.64603i
+
+![Julia set image](https://raw.githubusercontent.com/Horizon-NTH/FractalExplorer/master/assets/screenshots/julia5.png)
+ > Julia set with a complex c as c = -0.344549 + 0.613728i
+
+![Julia set image](https://raw.githubusercontent.com/Horizon-NTH/FractalExplorer/master/assets/screenshots/julia6.png)
+ > Julia set with a complex c as c = -0.829071
+
+![Julia set image](https://raw.githubusercontent.com/Horizon-NTH/FractalExplorer/master/assets/screenshots/julia7.png)
+ > Julia set with a complex c as c = 0.258412
+
+![Julia set image](https://raw.githubusercontent.com/Horizon-NTH/FractalExplorer/master/assets/screenshots/julia8.png)
+ > Julia set with a complex c as c = -0.807537 - 0.161507i
+
+![Julia set image](https://raw.githubusercontent.com/Horizon-NTH/FractalExplorer/master/assets/screenshots/julia9.png)
+ > Julia set with a complex c as c = -0.753701 - 0.139973i
+
+![Julia set image](https://raw.githubusercontent.com/Horizon-NTH/FractalExplorer/master/assets/screenshots/julia10.png)
+ > Julia set with a complex c as c = -0.753701 - 0.053836i
+
+![Julia set image](https://raw.githubusercontent.com/Horizon-NTH/FractalExplorer/master/assets/screenshots/julia11.png)
+ > Julia set with a complex c as c = 0.344549 - 0.053836i
