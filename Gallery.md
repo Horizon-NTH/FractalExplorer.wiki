@@ -5,6 +5,7 @@
 * [Mandelbrot Set](#mandelbrot-set)
 * [Julia Set](#julia-set)
 * [Burning Ship](#burning-ship)
+* [Newton fractal](#newton-fractal)
 
 ---
 
@@ -101,3 +102,16 @@
 
 ![Burning Ship image](https://raw.githubusercontent.com/Horizon-NTH/FractalExplorer/master/assets/screenshots/burningship5.png)
  > Burning Ship centered at (-0.09160282405327384303, -1.0995976329908700997) with an offset of 6.6600065872774472119e-05
+
+---
+
+## [Newton fractal](https://en.wikipedia.org/wiki/Newton_fractal)
+
+![Newton fractal image](https://raw.githubusercontent.com/Horizon-NTH/FractalExplorer/master/assets/screenshots/newton0.png)
+ > Newton fractal centered at (0, 0) with an offset of 2
+
+![Newton fractal image](https://raw.githubusercontent.com/Horizon-NTH/FractalExplorer/master/assets/screenshots/newton1.png)
+ > Burning Ship centered at (0, 0) with a smaller offset
+
+![Newton fractal image](https://raw.githubusercontent.com/Horizon-NTH/FractalExplorer/master/assets/screenshots/newton2.png)
+ > Newton fractal centered at (0, 0) with an offset of 2 and a different colorization
