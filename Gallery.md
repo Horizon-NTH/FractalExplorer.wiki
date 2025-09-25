@@ -111,7 +111,7 @@
  > Newton fractal centered at (0, 0) with an offset of 2
 
 ![Newton fractal image](https://raw.githubusercontent.com/Horizon-NTH/FractalExplorer/master/assets/screenshots/newton1.png)
- > Burning Ship centered at (0, 0) with a smaller offset
+ > Newton fractal centered at (0, 0) with a smaller offset
 
 ![Newton fractal image](https://raw.githubusercontent.com/Horizon-NTH/FractalExplorer/master/assets/screenshots/newton2.png)
  > Newton fractal centered at (0, 0) with an offset of 2 and a different colorization
